@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-R" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <link href="font" rel="stylesheet" />
+    <link rel="stylesheet" href="Form.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <h2>Contact Us</h2>
+      <form action="#" method="POST">
+        <div class="form-row two-columns">
+          <div>
+            <input
+              type="text"
+              id="firstName"
+              name="firstName"
+              placeholder="First Name*"
+              required
+            />
+          </div>
+          <div>
+            <input
+              type="text"
+              id="lastName"
+              name="lastName"
+              placeholder="Last Name*"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="form-row two-columns">
+          <div>
+            <input
+              type="text"
+              id="company"
+              name="company"
+              placeholder="Company"
+            />
+          </div>
+          <div>
+            <input
+              type="text"
+              id="zipCode"
+              name="zipCode"
+              placeholder="ZIP/Postal Code*"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="form-row two-columns">
+          <div>
+            <input
+              type="tel"
+              id="phoneNumber"
+              name="phoneNumber"
+              placeholder="Phone Number*"
+              required
+            />
+          </div>
+          <div>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Email*"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Message"
+          ></textarea>
+        </div>
+
+        <div class="radio-group">
+          <p>Are you a new customer?</p>
+          <div class="radio-options">
+            <div class="radio-option">
+              <input
+                type="radio"
+                id="newCustomerYes"
+                name="newCustomer"
+                value="yes"
+              />
+              <label for="newCustomerYes">Yes</label>
+            </div>
+            <div class="radio-option">
+              <input
+                type="radio"
+                id="newCustomerNo"
+                name="newCustomer"
+                value="no"
+              />
+              <label for="newCustomerNo">No</label>
+            </div>
+            <div class="radio-option">
+              <input
+                type="radio"
+                id="newCustomerNeither"
+                name="newCustomer"
+                value="neither"
+              />
+              <label for="newCustomerNeither">Neither</label>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </body>
+</html>

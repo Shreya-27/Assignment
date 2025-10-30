@@ -1,0 +1,181 @@
+@font-face {
+  font-family: "Mont";
+  src: url("font/fonnts.com-Mont_Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+  border: 1px solid #f1f1f1;
+  font-family: "Mont", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0;
+  color: #535456;
+}
+
+.form-container {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 35px;
+  width: 100%;
+  max-width: 504px;
+  box-sizing: border-box;
+}
+
+h2 {
+  font-family: "Work Sans", sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  text-align: center;
+  margin: 0;
+  margin-bottom: 14px;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.form-row.two-columns > div {
+  flex: 1;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px 10px;
+  border: 1px solid #ebebeb;
+  background-color: #fafafa;
+  font-family: "Mont", sans-serif;
+  font-weight: 400;
+  border-radius: 2px;
+  color: #333333;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+input::placeholder,
+textarea::placeholder {
+  font-family: "Mont", sans-serif;
+  font-weight: 400;
+  color: #535456;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #a6c9e2;
+  box-shadow: 0 0 0 2px rgba(166, 201, 226, 0.4);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.radio-group {
+  margin-bottom: 14px;
+}
+
+.radio-group p {
+  font-size: 12px;
+  margin-bottom: 10px;
+  margin-top: 0;
+}
+
+.radio-options {
+  display: flex;
+  justify-content: space-between;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+}
+
+.radio-option input {
+  appearance: none;
+  -webkit-appearance: none;
+  padding: 0;
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  border: 1px solid #ebebeb;
+  border-radius: 3px;
+  margin-right: 5px;
+  cursor: pointer;
+  position: relative;
+  outline: none;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.radio-option input:checked {
+  border-color: #c44536;
+  background-color: #c44536;
+}
+
+.radio-option input:checked::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 6px;
+  height: 6px;
+
+  border-radius: 1px;
+  background-color: #fff9f9;
+}
+
+button {
+  width: auto;
+  font-family: "Mont", sans-serif;
+  font-weight: 400;
+  padding: 7px 10px;
+  background-color: #c44536;
+  color: #ffffff;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #c03d2e;
+}
+
+@media (max-width: 500px) {
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+  .form-row.two-columns > div {
+    margin-bottom: 10px;
+  }
+  .form-row.two-columns > div:last-child {
+    margin-bottom: 0;
+  }
+  .radio-options {
+    flex-direction: column;
+    gap: 10px;
+    justify-content: flex-start;
+  }
+}
